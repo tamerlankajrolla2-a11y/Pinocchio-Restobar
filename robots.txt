@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tamerlankajrolla2-a11y.github.io/Pinocchio-Restobar/sitemap.xml
